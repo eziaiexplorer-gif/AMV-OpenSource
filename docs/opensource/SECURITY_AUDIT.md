@@ -10,4 +10,4 @@ Project tools handle media and can run locally authored scene code. Use trusted 
 
 The showcase uses original Canvas and Three.js artwork, a fictional vector identity and score, an original diagram, and a computer-drawn plate with a test tone. The synthetic plate uses no person's footage, voice, or transcript. Demo source and reproduction instructions are in the [gallery](../../examples/showcase/README.md). The demo sources and authored artwork carry MIT terms. Redistribution of the fonts is covered by the notices shipped beside them. No external brand marks, reference media, archived release binaries, or model weights are included.
 
-The source and notices review covers this allowlist. Owner sign-off on the original code's eligibility and release materials remains part of publication.
+The license text matches SPDX MIT. The repository-local license check passed for the installed base wheels, locked npm packages, and all nine bundled fonts. No third-party media or model files ship in the source distribution. The owner still needs to confirm the code's eligibility and approve the release materials.

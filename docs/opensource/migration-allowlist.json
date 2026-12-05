@@ -117,6 +117,10 @@
       "origin": "new"
     },
     {
+      "path": "docs/opensource/FINAL_RELEASE_REPORT.md",
+      "origin": "new"
+    },
+    {
       "path": "docs/opensource/MIGRATION_REPORT.md",
       "origin": "new"
     },
@@ -274,7 +278,7 @@
     },
     {
       "path": "references/creative-design-constitution.md",
-      "origin": "unchanged"
+      "origin": "adapted"
     },
     {
       "path": "references/creative-style-selection.md",
@@ -418,7 +422,7 @@
     },
     {
       "path": "scripts/brand_motion_prism.js",
-      "origin": "unchanged"
+      "origin": "adapted"
     },
     {
       "path": "scripts/brand_motion_scene.js",

@@ -14,7 +14,14 @@ Set `AMV_BROWSER_EXECUTABLE` to an installed browser executable if automatic det
 
 ## Windows
 
-From a user-owned checkout run `INSTALL-AMV.cmd`, then `TEST-AMV.cmd -RenderSamples` from PowerShell or run `./TEST-AMV.ps1 -RenderSamples`. Invoke the CLI through `.venv\Scripts\python.exe`. When using agents, activate `.venv` in their parent shell so the stdio command resolves the correct interpreter.
+From the checkout in PowerShell, run:
+
+```powershell
+.\INSTALL-AMV.cmd
+.\TEST-AMV.cmd -RenderSamples
+```
+
+Invoke the CLI through `.\.venv\Scripts\python.exe`. When using agents, activate `.venv` in their parent shell so the stdio command resolves the correct interpreter.
 
 ## Local assets and optional workers
 

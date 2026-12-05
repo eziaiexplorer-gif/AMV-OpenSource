@@ -129,7 +129,7 @@ window.createBrandPrism = (b, parts, {W,H,clamp,mix,ease,color,polygon,label,mar
     const dark=s.stage==='ink';
     c.fillStyle=dark?p.paper:p.ink;
     c.save(); c.globalAlpha=ease((t-.06)/.41);
-    label(c,s.chapter,x,224,23); c.restore();
+    label(c,s.chapter,x,224,50); c.restore();
     typeLine(c,s.lines[0],x,474,fit(s.lines[0],face,weight,contrast?218:158),face,(t-.07)/.74,weight);
     c.fillStyle=dark ? p.pale : p.shadow;
     typeLine(c,s.lines[1],x+4,623,fit(s.lines[1],'Space',510,126),'Space',(t-.18)/.81,510);
@@ -158,7 +158,7 @@ window.createBrandPrism = (b, parts, {W,H,clamp,mix,ease,color,polygon,label,mar
     c.fillStyle=ink;
     typeLine(c,b.name,x+iconWidth+gap,baseline,238,b.wordmarkFont,(t-.11)/.86,b.wordmarkWeight);
     c.save(); c.globalAlpha=ease((t-.59)/.42);
-    c.fillStyle=ink; c.textAlign='center'; c.font='400 36px Space';
+    c.fillStyle=ink; c.textAlign='center'; c.font='400 58px Space';
     c.fillText(b.tagline,0,179,W-265); c.restore();
     c.restore();
   }

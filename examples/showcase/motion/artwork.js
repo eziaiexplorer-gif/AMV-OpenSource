@@ -49,7 +49,7 @@
       ctx.fillStyle = '#e8f5ef';
       ctx.font = '600 104px sans-serif';
       ctx.fillText('Pulse Ring', w * .11, h * .265);
-      ctx.font = '34px monospace';
+      ctx.font = '42px monospace';
       ctx.fillStyle = mint;
       ctx.fillText('SIGNAL TRACE', w * .115, h * .725);
       const label = progress < 1 ? 'ACQUIRING' : 'LOCKED';

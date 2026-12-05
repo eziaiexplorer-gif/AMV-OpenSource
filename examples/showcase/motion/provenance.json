@@ -4,7 +4,7 @@
   "files": {
     "artwork.js": {
       "origin": "authored",
-      "sha256": "b7bb8406e90a3563a5ddf31240636309d734f0416a31499acf183b0531b87b3b",
+      "sha256": "badd11ac7675311ad2be1b4ca9f76cd8da2af2c92de97435a02d5fd96086a4a6",
       "creator": "AMV contributors",
       "method": "Original deterministic Canvas artwork for the release showcase",
       "upstream": "Original work for this distribution",

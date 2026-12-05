@@ -17,7 +17,7 @@ Python plans scenes, times captions, processes footage, and builds an editable p
 
 ## Make your first video
 
-Install Python 3.12, Node.js 20+, FFmpeg, FFprobe, and Chromium. Use `INSTALL-AMV.cmd` on Windows. See the installation guide for platform details and optional workers.
+Install Python 3.12, Node.js 20+, FFmpeg, FFprobe, and Chromium. Run this example from the checkout in a Linux shell. For Windows commands and optional workers, see the [installation guide](docs/INSTALLATION.md).
 
 ```sh
 bash scripts/setup.sh
@@ -27,7 +27,7 @@ python scripts/fast_produce.py --script-file examples/showcase/type.txt --style 
 node scripts/verify_and_render.js --html work/first/index.html --render --out work/first.mp4
 ```
 
-Edit the source in `work/first/`, including the HTML, scene code, timeline, and staged assets. Preserve the original script and any authored artwork beside the project for future revisions. Use fresh directories for new builds.
+The example produces a four-second portrait MP4 at `work/first.mp4`. Edit the HTML, scene code, timeline, and staged assets in `work/first/`. Preserve the original script and any authored artwork beside the project, and use a fresh directory for each build.
 
 ## Work with an agent
 
