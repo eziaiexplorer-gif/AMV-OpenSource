@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "mode": "NATIVE_AGENT_AUTHORED",
+  "files": {
+    "artwork.js": {
+      "origin": "authored",
+      "sha256": "66a8944e6cc89459ba64c7a59db0d93e79dc298511b2f3f13c501232036925e5",
+      "creator": "AMV contributors",
+      "method": "Original deterministic visual fixture",
+      "upstream": "Original AMV code",
+      "rights": "MIT, as distributed in this package"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "auto-motion-video-editor": {
+      "command": "python",
+      "args": [
+        "scripts/mcp_server.py"
+      ]
+    }
+  }
+}

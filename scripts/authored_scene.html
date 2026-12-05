@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Editable motion project</title>
+  <style>
+    $font_css
+    html, body { margin: 0; overflow: hidden; background: #141414; }
+    #stage { position: relative; width: ${width}px; height: ${height}px; overflow: hidden; transform-origin: top left; }
+    #authored-motion { position: absolute; inset: 0; isolation: isolate; }
+    #caption-dock { position: absolute; z-index: 10; width: max-content; max-width: calc(100% - ${left}px - ${right}px);
+      box-sizing: border-box; left: 50%; transform: translateX(-50%); bottom: ${bottom}px;
+      padding: .25em .6em; background: #151719; border-radius: .35em; color: #f9f6ee;
+      font: 600 38px/1.3 var(--font-ui-body); text-align: center; }
+    .cap-word { display: inline; margin: 0 .13em; }
+    .cap-word.active { color: #f9d37a; }
+  </style>
+  $artwork_css
+</head>
+<body>
+  <main id="stage">
+    <div id="authored-motion"></div>
+    <div class="caption-dock" id="caption-dock" hidden></div>
+  </main>
+  <script type="application/json" id="timeline-data">$timeline</script>
+  <script type="application/json" id="fonts-data">$faces</script>
+  <script src="src/scene_runtime.js"></script>
+  <script src="src/smooth_physics_engine.js"></script>
+  <script src="src/authored_character_rig.js"></script>
+  <script src="src/authored_art_rig.js"></script>
+  <script src="src/authored_graphics.js"></script>
+  <script src="artwork/artwork.js"></script>
+  <script src="src/authored_scene.js"></script>
+</body>
+</html>

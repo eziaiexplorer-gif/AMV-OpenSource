@@ -1,0 +1,283 @@
+@font-face { font-family: TH Archivo; src: url('../assets/fonts/ArchivoBlack.ttf'); }
+@font-face { font-family: TH Instrument; src: url('../assets/fonts/InstrumentSerif.ttf'); }
+@font-face { font-family: TH Space; src: url('../assets/fonts/SpaceGrotesk.ttf'); font-weight: 300 700; }
+@font-face { font-family: TH Barlow; src: url('../assets/fonts/BarlowCondensed.ttf'); font-weight: 700; }
+@font-face { font-family: TH Caveat; src: url('../assets/fonts/Caveat.woff2'); font-weight: 400 700; }
+
+#th-background, #th-title, #th-depth-line, #th-layer-background, #th-layer-behind-subject,
+#th-layer-front, #th-gesture-line { position: absolute; pointer-events: none; }
+#th-background, #th-gesture-line { inset: 0; width: 100%; height: 100%; }
+#th-background { z-index: 1; background: radial-gradient(ellipse at 65% 40%, #18332d, #10181e 70%); }
+#th-title {
+  z-index: 9; font: 700 var(--th-title-size)/1.08 'TH Space', sans-serif;
+  color: var(--th-ink); letter-spacing: -.045em; text-wrap: balance;
+  padding-block: .045em .1em; padding-inline-end: .1em;
+  filter: drop-shadow(0 3px 15px #09061568);
+}
+#th-title .th-accent {
+  color: transparent; background: linear-gradient(106deg, var(--th-a), var(--th-b));
+  background-clip: text; box-decoration-break: clone;
+}
+#th-depth-line {
+  z-index: 4; height: 5px; border-radius: 4px;
+  background: linear-gradient(90deg, transparent, var(--th-b) 18%, var(--th-a) 80%, transparent);
+  box-shadow: 0 0 28px var(--th-a);
+}
+body[data-th-mode] {
+  --th-ink: #f4f7ee; --th-a: #f9ffb6; --th-b: #b7ee60;
+  --th-panel: #17251f; --th-panel-ink: #ecf4e6; --th-border: #b7ee6077;
+}
+body[data-th-mode] #source-video { position: absolute; z-index: 2; background: transparent; }
+body[data-th-mode] .video-vignette { display: none; }
+body[data-th-mode] #foreground-cutout { z-index: 5; }
+body[data-th-mode] .broll[data-layout="background"] { z-index: 3; filter: saturate(.45) brightness(.79); }
+body[data-th-mode] .broll[data-layout="cutaway"] { z-index: 7; }
+body[data-th-mode] .broll[data-layout="pip"] {
+  z-index: 8; right: auto; bottom: auto; border: 3px solid var(--th-border);
+  border-radius: 22px; box-shadow: 0 16px 36px #0004;
+}
+body[data-th-mode] #caption-dock {
+  left: var(--th-safe-left); right: var(--th-safe-right); width: auto;
+  padding: 23px 27px; min-height: 0; gap: 5px 13px;
+  border: 1px solid var(--th-border); border-radius: 19px;
+  background: var(--th-panel); box-shadow: 0 15px 35px #0003;
+}
+body[data-th-mode] .cap-word { color: var(--th-panel-ink); text-shadow: none; font-size: var(--th-caption-size); font-weight: 650; }
+body[data-th-mode] .cap-word.active { color: var(--th-b); font-weight: 800; }
+body[data-th-text="lime"] #th-title { font-family: 'TH Barlow', sans-serif; font-style: italic; text-transform: uppercase; letter-spacing: -.018em; }
+body[data-th-text="orchid"] {
+  --th-ink: #fff4f8; --th-a: #ffc5f5; --th-b: #ad87ff;
+  --th-panel: #21162f; --th-panel-ink: #fff0fc; --th-border: #b49ae777;
+}
+body[data-th-text="orchid"] #th-title { font-family: 'TH Archivo', sans-serif; font-weight: 400; }
+body[data-th-text="orchid"] #th-background {
+  background: radial-gradient(ellipse at 50% 35%, #6b3f77, #291b43 44%, #140f22 76%);
+}
+body[data-th-text="lilac"] {
+  --th-ink: #272038; --th-a: #814bdb; --th-b: #5436a7;
+  --th-panel: #fffefe; --th-panel-ink: #312747; --th-border: #c6b0eb;
+}
+body[data-th-text="lilac"] #th-title { filter: none; }
+body[data-th-text="lilac"] #th-title::after {
+  content: ''; display: block; width: 29%; height: 5px; margin: 20px 0 0;
+  border-radius: 4px; background: #9370dd;
+}
+body[data-th-text="newsprint"] {
+  --th-ink: #261d19; --th-a: #477719; --th-b: #237354;
+  --th-panel: #f9f2e1; --th-panel-ink: #251c18; --th-border: #aa9172;
+}
+body[data-th-text="newsprint"] #th-title { font-family: 'TH Instrument', Georgia, serif; font-weight: 400; filter: none; }
+body[data-th-text="newsprint"] #th-title .th-accent { font-style: italic; }
+body[data-th-text="red-pencil"] {
+  --th-ink: #28212a; --th-a: #bd2945; --th-b: #98283a;
+  --th-panel: #fff8ed; --th-panel-ink: #352b2f; --th-border: #b64a516a;
+}
+body[data-th-text="red-pencil"] #th-title { font-family: 'TH Archivo', sans-serif; font-weight: 400; filter: none; }
+body[data-th-text="red-pencil"] #th-title .th-accent {
+  font-family: 'TH Caveat', cursive; font-weight: 700; font-size: 1.12em;
+  text-decoration: underline solid #bc344b .04em; text-underline-offset: .12em;
+}
+body[data-th-mode="notebook-pip"] #th-background {
+  background-color: #f5efff; background-image: radial-gradient(#ad8fc675 1.5px, transparent 1.5px);
+  background-size: 28px 28px;
+}
+body[data-th-mode="editorial-split"] #th-background {
+  background: linear-gradient(0deg, #f4e7ce 0 52%, #e4ac8d 52% 84%, #f4e7ce 84%);
+}
+body[data-th-mode="paper-kinetic-whip"] #th-background {
+  background-image: linear-gradient(#ae52642b 1px, transparent 1px), linear-gradient(90deg, #ae52642b 1px, transparent 1px);
+  background-size: 42px 42px; background-color: #f8ead7;
+}
+body:is([data-th-mode="editorial-split"], [data-th-mode="paper-kinetic-whip"]) #th-title {
+  background: var(--th-panel);
+  border-radius: .13em;
+  padding: .08em .16em .12em;
+}
+#th-layer-background { z-index: 3; }
+#th-layer-behind-subject { z-index: 4; }
+#th-gesture-line { z-index: 9; }
+#th-layer-front { z-index: 10; }
+.th-process {
+  color: var(--th-panel-ink); background: var(--th-panel); border: 2px solid var(--th-border);
+  border-radius: 22px; padding: 22px; display: flex; flex-direction: column;
+  gap: 10px; box-shadow: 0px 14px 30px #0003;
+}
+.th-process.th-horizontal { flex-direction: row; }
+.th-step {
+  flex: 1; min-width: 0; font: 700 var(--th-step-size)/1.1 'TH Space', sans-serif;
+  padding: 10px 12px; overflow-wrap: break-word;
+  border-left: 4px solid var(--th-b); background: color-mix(in srgb, var(--th-b) 13%, transparent);
+}
+.th-process .th-connector { align-self: center; color: var(--th-b); font: 700 24px 'TH Space', sans-serif; }
+.th-layer-view { position: relative; background: transparent; }
+.th-layer-view canvas { width: 100%; height: auto; }
+.th-layer-labels { color: var(--th-panel-ink); display: flex; justify-content: center; gap: 10px; }
+.th-layer-labels .th-step { flex: 0 1 auto; background: var(--th-panel); border-radius: 8px; font-size: 25px; }
+
+body[data-th-caption="speaker"] #caption-dock {
+  justify-content: center; align-items: baseline; padding: 0 6px 8px;
+  background: transparent; box-shadow: none; border: 0;
+  column-gap: .26em; font-size: var(--th-caption-size); isolation: isolate;
+}
+body[data-th-caption="speaker"] .video-vignette {
+  display: block; background: linear-gradient(0deg,#101413b8,transparent 48%);
+}
+body[data-th-caption="speaker"] .cap-word {
+  font: 700 1.35em/1.12 'TH Space',sans-serif; letter-spacing: -.035em;
+  color: #fffdf4; text-shadow: 0 2px 5px #121310, 0 4px 18px #131613a8;
+}
+body[data-th-caption="speaker"] .cap-word.active:not(.phrase-accent) {
+  color: color-mix(in srgb, #fffdf4 76%, var(--th-b));
+}
+body[data-th-caption="speaker"] .cap-word.phrase-accent {
+  font: italic 400 1.62em/1 'TH Instrument',serif; letter-spacing: -.018em;
+  background: linear-gradient(115deg,var(--speaker-gradient-a,#fcffdb),var(--speaker-gradient-b,#c9fa79)); background-clip: text;
+  color: transparent; text-shadow: none; filter: drop-shadow(0 2px 4px #1b210d);
+}
+#th-layer-front > svg { display: block; width: 100%; height: auto; }
+#th-layer-front.th-insert { background: #151d22; display: grid; place-items: center; }
+#th-layer-front.th-insert > svg { width: 90%; max-height: 62%; transform: translateY(-9%); }
+#th-layer-front.th-insert-stage > svg { width: 100%; height: 100%; max-height: none; transform: none; }
+#th-layer-front.th-insert[hidden] { display: none; }
+
+body[data-th-mode="speaker"] #th-background { background: #151d22; }
+
+/* Gradients paint inside the span's background area. Synthetic italics can
+   extend past the advance on both sides, especially before punctuation. */
+body[data-th-caption="speaker"] .cap-word.phrase-accent {
+  line-height: 1.22; padding: .09em var(--ink-right,.30em) .10em var(--ink-left,.24em);
+  margin-inline: calc(-1 * var(--ink-left,.24em)) calc(-1 * var(--ink-right,.30em));
+  overflow: visible; flex: 0 0 auto; max-width: 100%;
+}
+body[data-th-caption="speaker"] .cap-word {
+  position: relative; transform-origin: 50% 80%; transition: none;
+  margin-block-end: var(--caption-travel, 0em);
+}
+body[data-th-caption="speaker"] #caption-dock[data-underline] .phrase-accent::after {
+  content: ''; position: absolute; left: var(--ink-left,.24em); right: var(--ink-right,.30em);
+  bottom: .12em; height: .035em; background: #c9fa79;
+  transform: scaleX(var(--ink-reveal,1)); transform-origin: left;
+}
+
+#th-gesture-line[hidden] { display: none; }
+
+body[data-th-caption="speaker"] #caption-dock[data-upper] {
+  top: var(--speaker-safe-top); bottom: auto;
+}
+
+body[data-th-caption="speaker"] #caption-dock[data-editorial] {
+  column-gap: .26em;
+}
+body[data-th-caption="speaker"] #caption-dock[data-editorial] .cap-word {
+  font-family: 'TH Barlow',sans-serif; font-weight: 700; letter-spacing: .005em;
+}
+body[data-th-caption="speaker"] #caption-dock[data-editorial] .phrase-accent {
+  font-family: 'TH Instrument',serif; font-weight: 400; letter-spacing: -.022em;
+  background-size: 175% 100%; background-position: calc(100% * var(--ink-reveal,1)) center;
+}
+body[data-th-caption="speaker"] #caption-dock[data-editorial][data-underline] .phrase-accent::after {
+  background: linear-gradient(90deg,var(--speaker-gradient-a),var(--speaker-gradient-b));
+}
+#th-layer-front.th-chapter {
+  background: #fcf3e1; border-radius: 18px; overflow: hidden;
+  box-shadow: 0 8px 20px #10101930;
+}
+#th-layer-front.th-chapter > svg { width: 100%; max-height: 100%; transform: none; }
+#th-gesture-line[data-contact] line { stroke: #f9d88d; stroke-width: 3; stroke-dasharray: 4 8; }
+#th-gesture-line[data-contact] circle { display: none; }
+
+body[data-th-caption="speaker"] #caption-dock[data-tracked] {
+  top: var(--speaker-lane); bottom: auto;
+}
+
+/* Give a short focal word its own baseline; hidden kinetic tokens retain their slots. */
+body[data-th-caption="speaker"] #caption-dock[data-headline] .phrase-accent {
+  flex-basis: 100%; text-align: center;
+  font-size: 2.15em; line-height: 1.04; margin-block: 0 .17em;
+}
+
+/* A fixed reading slot keeps the centerline stable when the next page is shorter.
+   Shrink letterforms inside the slot before changing a requested headline to plain text. */
+body[data-th-caption="speaker"] #caption-dock[data-display] {
+  box-sizing: border-box; min-height: 4.35em; align-content: center;
+  row-gap: .035em; column-gap: .28em; padding: .22em .38em .28em;
+}
+body[data-th-caption="speaker"] #caption-dock[data-display] .cap-word {
+  font: italic 400 calc(1.40em * var(--display-scale,1))/1.02 'TH Instrument',serif;
+  letter-spacing: .002em; color: #fff9e9; min-width: 0; overflow-wrap: anywhere;
+  text-shadow: 0 2px 4px #15141b, 0 4px 12px #171419b0; margin-block: 0;
+}
+body[data-th-caption="speaker"] #caption-dock[data-display] .phrase-accent {
+  font: 400 calc(2.18em * var(--display-scale,1))/1 'TH Archivo',sans-serif;
+  letter-spacing: -.043em; color: transparent; text-shadow: none;
+  padding-block: .06em .08em;
+  background: linear-gradient(105deg,var(--speaker-gradient-a,#fff3dc) 12%,var(--speaker-gradient-b,#edaf82) 90%);
+  background-clip: text;
+}
+body[data-th-caption="speaker"] #caption-dock[data-display][data-headline] .phrase-accent {
+  font-size: calc(2.22em * var(--display-scale,1)); margin: 0; box-sizing: border-box;
+}
+body[data-th-caption="speaker"] #caption-dock[data-display][data-display-plain] .cap-word {
+  font: 700 1.02em/1.08 'TH Barlow',sans-serif; letter-spacing: 0; flex-basis: auto;
+}
+
+body[data-th-production] #caption-dock[data-display] .cap-word {
+  font: 700 calc(1.32em * var(--display-scale,1))/1.03 'TH Barlow',sans-serif;
+  letter-spacing: .008em;
+}
+body[data-th-production] #caption-dock[data-display] .phrase-accent {
+  font: 400 calc(1.76em * var(--display-scale,1))/1.08 'TH Archivo',sans-serif;
+  letter-spacing: -.035em;
+}
+body[data-th-production] #caption-dock[data-display][data-display-plain] .cap-word {
+  font: 700 1.02em/1.08 'TH Barlow',sans-serif;
+}
+body[data-th-production="TH-01"] #caption-dock[data-display] .phrase-accent {
+  font-family: 'TH Barlow',sans-serif; font-weight: 700; font-style: italic; text-transform: uppercase;
+}
+body[data-th-production="TH-02"][data-th-mode="smart-roto-hook"] #th-background {
+  background: radial-gradient(ellipse at calc(39% + var(--th-stage-shift)) 36%,
+    hsl(var(--th-stage-hue) 78% 49%), hsl(var(--th-stage-hue) 64% 27%) 44%, #1a102a 76%);
+}
+body[data-th-production="TH-02"] #th-title, body[data-th-production="TH-04"] #th-title {
+  text-align: center; line-height: .98; overflow-wrap: anywhere;
+}
+body[data-th-production="TH-02"] #th-title { letter-spacing: -.059em; text-transform: uppercase; }
+body[data-th-production="TH-02"] #foreground-cutout {
+  filter: drop-shadow(0 17px 30px #270d35a6) drop-shadow(0 0 5px #f398e26e);
+}
+body[data-th-production="TH-03"][data-th-mode="notebook-pip"] #th-background {
+  background: #eee7ff; background-image: linear-gradient(0deg,#d8cafa 1px,transparent 1px);
+  background-size: 100% 42px;
+}
+body[data-th-production="TH-04"] #caption-dock[data-display] .phrase-accent {
+  font-family: 'TH Instrument',serif; font-size: calc(2.05em * var(--display-scale,1));
+}
+body[data-th-production="TH-04"] #th-title { letter-spacing: -.035em; }
+@media (orientation: landscape) {
+  body[data-th-mode="editorial-split"][data-th-text="newsprint"] #th-background {
+    background:
+      linear-gradient(90deg, #e0d1b7 1px, transparent 1px) left 5.1% top 29% / 100% 52% no-repeat,
+      radial-gradient(ellipse at 77% 45%, #e5ba98, #f2e9d3 55%, #f8f0dc);
+  }
+  body[data-th-mode="editorial-split"][data-th-text="newsprint"] #th-title {
+    line-height: 1.19; text-align: left; padding: .08em .15em .15em;
+    color: #26372f; background: transparent;
+    transform: translateY(124px); box-sizing: border-box;
+  }
+  body[data-th-mode="editorial-split"][data-th-text="newsprint"] .video-vignette { display: none; }
+  body[data-th-mode="editorial-split"][data-th-text="newsprint"] #caption-dock[data-editorial] {
+    justify-content: flex-start; right: 44%; left: var(--th-safe-left);
+  }
+  body[data-th-mode="editorial-split"][data-th-text="newsprint"] #caption-dock .cap-word {
+    color: #293b35; text-shadow: none;
+  }
+}
+body[data-th-production="TH-05"] #caption-dock[data-display] .phrase-accent {
+  font-family: 'TH Caveat',cursive; font-weight: 700; font-size: calc(2em * var(--display-scale,1));
+  letter-spacing: -.025em;
+}
+body[data-th-production="TH-05"] #caption-dock[data-display]:not([data-display-plain]) .th-numeral {
+  font-family: 'TH Archivo',sans-serif; font-weight: 400; font-variant-numeric: tabular-nums;
+  font-size: calc(1.68em * var(--display-scale,1)); color: #ff5973; letter-spacing: -.08em;
+}

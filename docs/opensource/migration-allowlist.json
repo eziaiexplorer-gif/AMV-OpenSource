@@ -1,0 +1,972 @@
+{
+  "files": [
+    {
+      "path": ".agents/skills/auto-motion-video-editor/SKILL.md",
+      "origin": "adapted"
+    },
+    {
+      "path": ".claude/skills/auto-motion-video-editor/SKILL.md",
+      "origin": "new"
+    },
+    {
+      "path": ".env.example",
+      "origin": "unchanged"
+    },
+    {
+      "path": ".gitattributes",
+      "origin": "unchanged"
+    },
+    {
+      "path": ".github/workflows/quality.yml",
+      "origin": "new"
+    },
+    {
+      "path": ".gitignore",
+      "origin": "adapted"
+    },
+    {
+      "path": ".mcp.json",
+      "origin": "unchanged"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "origin": "new"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "origin": "new"
+    },
+    {
+      "path": "CLAUDE.md",
+      "origin": "new"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "origin": "new"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "origin": "new"
+    },
+    {
+      "path": "INSTALL-AMV.cmd",
+      "origin": "adapted"
+    },
+    {
+      "path": "INSTALL-AMV.ps1",
+      "origin": "unchanged"
+    },
+    {
+      "path": "LICENSE",
+      "origin": "adapted"
+    },
+    {
+      "path": "README.id.md",
+      "origin": "new"
+    },
+    {
+      "path": "README.md",
+      "origin": "adapted"
+    },
+    {
+      "path": "ROADMAP.md",
+      "origin": "new"
+    },
+    {
+      "path": "SECURITY.md",
+      "origin": "new"
+    },
+    {
+      "path": "SKILL.md",
+      "origin": "adapted"
+    },
+    {
+      "path": "TEST-AMV.cmd",
+      "origin": "adapted"
+    },
+    {
+      "path": "TEST-AMV.ps1",
+      "origin": "unchanged"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "origin": "new"
+    },
+    {
+      "path": "VERSION",
+      "origin": "unchanged"
+    },
+    {
+      "path": "config/asset-assisted-digests.json",
+      "origin": "adapted"
+    },
+    {
+      "path": "docs/INSTALLATION.md",
+      "origin": "adapted"
+    },
+    {
+      "path": "docs/MCP.md",
+      "origin": "new"
+    },
+    {
+      "path": "docs/opensource/ANTHROPIC_APPLICATION.md",
+      "origin": "new"
+    },
+    {
+      "path": "docs/opensource/COMMUNITY_ROADMAP.md",
+      "origin": "new"
+    },
+    {
+      "path": "docs/opensource/MIGRATION_REPORT.md",
+      "origin": "new"
+    },
+    {
+      "path": "docs/opensource/PROJECT_MISSION.md",
+      "origin": "new"
+    },
+    {
+      "path": "docs/opensource/PUBLIC_RELEASE_CHECKLIST.md",
+      "origin": "new"
+    },
+    {
+      "path": "docs/opensource/SECURITY_AUDIT.md",
+      "origin": "new"
+    },
+    {
+      "path": "docs/opensource/TECHNICAL_OVERVIEW.md",
+      "origin": "new"
+    },
+    {
+      "path": "docs/opensource/TEST_REPORT.md",
+      "origin": "new"
+    },
+    {
+      "path": "docs/opensource/migration-allowlist.json",
+      "origin": "new"
+    },
+    {
+      "path": "examples/release/canvas/artwork.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "examples/release/canvas/provenance.json",
+      "origin": "unchanged"
+    },
+    {
+      "path": "examples/release/script.txt",
+      "origin": "unchanged"
+    },
+    {
+      "path": "examples/release/three/artwork.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "examples/release/three/provenance.json",
+      "origin": "unchanged"
+    },
+    {
+      "path": "examples/showcase/README.md",
+      "origin": "new"
+    },
+    {
+      "path": "examples/showcase/brand/relay-prism.json",
+      "origin": "new"
+    },
+    {
+      "path": "examples/showcase/brand/relay.json",
+      "origin": "new"
+    },
+    {
+      "path": "examples/showcase/captions.json",
+      "origin": "new"
+    },
+    {
+      "path": "examples/showcase/documentary.txt",
+      "origin": "new"
+    },
+    {
+      "path": "examples/showcase/documentary/artwork.js",
+      "origin": "new"
+    },
+    {
+      "path": "examples/showcase/documentary/provenance.json",
+      "origin": "new"
+    },
+    {
+      "path": "examples/showcase/motion.txt",
+      "origin": "new"
+    },
+    {
+      "path": "examples/showcase/motion/artwork.js",
+      "origin": "new"
+    },
+    {
+      "path": "examples/showcase/motion/provenance.json",
+      "origin": "new"
+    },
+    {
+      "path": "examples/showcase/plate.py",
+      "origin": "new"
+    },
+    {
+      "path": "examples/showcase/reproduce.sh",
+      "origin": "new"
+    },
+    {
+      "path": "examples/showcase/type.txt",
+      "origin": "new"
+    },
+    {
+      "path": "examples/showcase/type/artwork.js",
+      "origin": "new"
+    },
+    {
+      "path": "examples/showcase/type/provenance.json",
+      "origin": "new"
+    },
+    {
+      "path": "opencode.json",
+      "origin": "unchanged"
+    },
+    {
+      "path": "package-lock.json",
+      "origin": "adapted"
+    },
+    {
+      "path": "package.json",
+      "origin": "adapted"
+    },
+    {
+      "path": "references/INDEX.md",
+      "origin": "adapted"
+    },
+    {
+      "path": "references/authored-character-rig.md",
+      "origin": "adapted"
+    },
+    {
+      "path": "references/authored-motion-and-action-sound.md",
+      "origin": "adapted"
+    },
+    {
+      "path": "references/authored-motion-graphics.md",
+      "origin": "adapted"
+    },
+    {
+      "path": "references/authored-three-production.md",
+      "origin": "adapted"
+    },
+    {
+      "path": "references/automation-pipeline.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "references/cli-scripts-and-mcp-bundle.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "references/client-production-brief.md",
+      "origin": "adapted"
+    },
+    {
+      "path": "references/context-visual-intelligence.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "references/creative-design-constitution.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "references/creative-style-selection.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "references/display-captions.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "references/logo-asset-handling.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "references/lowpoly-world-sim-engine.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "references/mcp-integration.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "references/native-character-production.md",
+      "origin": "adapted"
+    },
+    {
+      "path": "references/professional-brand-motion.md",
+      "origin": "adapted"
+    },
+    {
+      "path": "references/professional-sound-design.md",
+      "origin": "adapted"
+    },
+    {
+      "path": "references/prompt-normalizer-and-autocorrect.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "references/smooth-animation-and-anti-slop.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "references/style-presets.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "references/talking-head-edits.md",
+      "origin": "adapted"
+    },
+    {
+      "path": "references/talking-head-engine.md",
+      "origin": "adapted"
+    },
+    {
+      "path": "references/talking-head-reference-matching.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "references/threejs-isometric-engine.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "references/typography-and-font-system.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "requirements-tracking.txt",
+      "origin": "unchanged"
+    },
+    {
+      "path": "requirements.lock.txt",
+      "origin": "unchanged"
+    },
+    {
+      "path": "requirements.txt",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/artwork_provenance.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/audio_analysis.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/author_motion.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/authored_art_rig.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/authored_character_rig.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/authored_cutaway.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/authored_graphics.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/authored_ink_figure.mjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/authored_pose_layers.mjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/authored_scene.html",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/authored_scene.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/authored_svg_volume.mjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/authored_three.mjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/auto_corrector.py",
+      "origin": "adapted"
+    },
+    {
+      "path": "scripts/brand_motion.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/brand_motion_audio.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/brand_motion_prism.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/brand_motion_scene.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/caption_alignment.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/check_installation.py",
+      "origin": "adapted"
+    },
+    {
+      "path": "scripts/continuous_tracking.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/creative_design.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/design_gate.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/editorial_drawing.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/elevenlabs_tts.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/fast_produce.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/init_studio_project.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/mcp_server.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/media_tools.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/metric_numbers.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/modnet_matte.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/motion_plan.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/new_reels_project.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/portfolio_assets/fonts/BricolageGrotesque-LICENSE.txt",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/portfolio_assets/fonts/BricolageGrotesque.woff2",
+      "origin": "adapted"
+    },
+    {
+      "path": "scripts/portfolio_assets/fonts/Caveat-LICENSE.txt",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/portfolio_assets/fonts/Caveat.woff2",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/portfolio_assets/fonts/SpaceMono-LICENSE.txt",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/portfolio_assets/fonts/SpaceMono.woff2",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/portfolio_models/geometry.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/portfolio_shorts/canvas.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/production_pipeline.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/professional_sound.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/project_output.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/reference_matching.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/render_checks.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/render_runtime.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/run_smoke_tests.py",
+      "origin": "adapted"
+    },
+    {
+      "path": "scripts/scene_plan.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/scene_runtime.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/semantic_visual_architect.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/setup.ps1",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/setup.sh",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/sfx_generator.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/smooth_physics_engine.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/sound_design.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/sound_foley.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/sound_library.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/sound_remux.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/speech_transcription.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/story_world.py",
+      "origin": "adapted"
+    },
+    {
+      "path": "scripts/studio_assembly.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_characters.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_fonts/ArchivoBlack-OFL.txt",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_fonts/ArchivoBlack.ttf",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_fonts/AtkinsonHyperlegibleNext-OFL.txt",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_fonts/AtkinsonHyperlegibleNext.ttf",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_fonts/BarlowCondensed-OFL.txt",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_fonts/BarlowCondensed.ttf",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_fonts/IBMPlexMono-OFL.txt",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_fonts/IBMPlexMono.ttf",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_fonts/InstrumentSerif-OFL.txt",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_fonts/InstrumentSerif.ttf",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_fonts/README.md",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_fonts/SpaceGrotesk-OFL.txt",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_fonts/SpaceGrotesk.ttf",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_particles.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_product_models.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_reference_assets.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_reference_styles.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_shader.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/studio_typography.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/talking_head_art.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/talking_head_auto_editor.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/talking_head_camera.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/talking_head_color.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/talking_head_composition.css",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/talking_head_composition.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/talking_head_director.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/talking_head_layers.mjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/talking_head_projection.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/talking_head_shots.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/talking_head_styles.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/timeline_tools.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/tracking_runtime.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/verify_and_render.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/visual_planner.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/visual_styles.js",
+      "origin": "unchanged"
+    },
+    {
+      "path": "scripts/whisper_cpp_asr.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/advanced_motion.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/authored_art_rig.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/authored_character_rig.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/authored_graphics.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/authored_pose_layers.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/authored_render.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/brand_motion.test.cjs",
+      "origin": "adapted"
+    },
+    {
+      "path": "tests/design_gate.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/make_composition_fixture.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/make_glb_fixture.py",
+      "origin": "new"
+    },
+    {
+      "path": "tests/make_production_fixture.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/make_production_integration.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/make_tracking_fixture.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/matte_seek.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/mcp_smoke.py",
+      "origin": "new"
+    },
+    {
+      "path": "tests/priority_two_browser.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/production_browser.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/production_integration.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/render_runtime.test.cjs",
+      "origin": "adapted"
+    },
+    {
+      "path": "tests/scene_blueprint.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/svg_character.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/talking_head_camera.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/talking_head_composition.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/talking_head_glyph.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_artwork_origin.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_authored_motion.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_caption_alignment_audit.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_creative_design.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_gesture_motion.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_modnet_matte.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_motion_plan.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_pose_matte.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_priority_one.py",
+      "origin": "adapted"
+    },
+    {
+      "path": "tests/test_priority_two.py",
+      "origin": "adapted"
+    },
+    {
+      "path": "tests/test_production_integration.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_professional_sound.py",
+      "origin": "adapted"
+    },
+    {
+      "path": "tests/test_r3_direction.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_reference_matching.py",
+      "origin": "adapted"
+    },
+    {
+      "path": "tests/test_reviewed_tracking.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_scene_plan.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_sound_design.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_speech_transcription.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_sprint_one.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_story_world.py",
+      "origin": "adapted"
+    },
+    {
+      "path": "tests/test_sync_integration.py",
+      "origin": "adapted"
+    },
+    {
+      "path": "tests/test_talking_head_direction.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_talking_head_styles.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_talking_head_transfer.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_typography_audit.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_visual_intent.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/test_whisper_cpp.py",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tests/through_poses.test.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tools/check_distribution.py",
+      "origin": "new"
+    },
+    {
+      "path": "tools/extract_svg_character.cjs",
+      "origin": "unchanged"
+    },
+    {
+      "path": "tools/reference_frame_pairs.py",
+      "origin": "unchanged"
+    }
+  ]
+}

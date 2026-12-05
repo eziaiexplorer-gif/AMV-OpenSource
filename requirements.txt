@@ -1,0 +1,3 @@
+# Base vision dependencies. Use requirements.lock.txt for the validated Python 3.12 install.
+opencv-python>=4.8.0.76
+numpy>=1.24.0

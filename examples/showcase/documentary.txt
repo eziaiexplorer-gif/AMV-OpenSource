@@ -1,0 +1,2 @@
+RONDE 1: Store sunlight as heat.
+RONDE 2: Release the stored heat after sunset.

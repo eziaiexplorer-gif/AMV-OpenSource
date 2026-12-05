@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "mode": "NATIVE_AGENT_AUTHORED",
+  "files": {
+    "artwork.js": {
+      "origin": "authored",
+      "sha256": "5bf40b822e95f672d9f539fbb2dd553fd23096fd421d6d2fccc609877ed5cff0",
+      "creator": "AMV contributors",
+      "method": "Original deterministic Canvas artwork for the release showcase",
+      "upstream": "Original work for this distribution",
+      "rights": "MIT"
+    }
+  }
+}

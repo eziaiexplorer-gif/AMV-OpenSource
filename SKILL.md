@@ -1,0 +1,17 @@
+---
+name: auto-motion-video-editor
+description: Plan, build, verify and deliver editable video using Auto Motion Video Editor. Use for talking-head edits, motion graphics, licensed brand motion, native 3D, character animation, documentaries, explainers and sound design.
+---
+
+# Auto Motion Video Editor
+
+Run from the AMV installation folder. Read the [Creative Design Constitution](references/creative-design-constitution.md) before planning any production. Follow its STOP-SLOP and UNSLOP workflow for every route by default. Use the [installation guide](docs/INSTALLATION.md), the [production guide](docs/MCP.md) and the references for the chosen route.
+
+1. **Define the delivery.** Record audience, objective, script or authorized recording, language, references, aspect ratios, duration, source handover and publication permissions. Record asset, voice and brand rights separately. Resolve missing material before promising a treatment.
+2. **Record creative direction.** Analyze composition, rhythm, typography, camera and sound in the references. Translate those principles into original art direction. Record the brief and the viewer's attention, action and change for each beat in `design` in the existing scene plan, motion plan or brand brief. Mark authored decisions and evidence-based automation.
+3. **Choose the production path.** Build an offline preset with `scripts/fast_produce.py`, an editable Canvas or Three.js project with `scripts/author_motion.py`, or a footage edit with `fast_produce.py --input-video`. Use `scripts/brand_motion.js` for an authorized identity. These routes and the review commands are mapped in the [CLI/MCP guide](references/cli-scripts-and-mcp-bundle.md).
+4. **Prepare sound and timing.** Preserve original speech when editing footage. Import approved WAV or MP3 narration with an audio manifest. Choose a caption-led treatment or a silent plan when voice is unnecessary. Record timestamp provenance and use phrase emphasis where word bounds are estimated. Design effects around visible action, material and rhythm. Keep dialogue intelligible.
+5. **Build and review a difficult beat.** Use a fresh output directory per revision and aspect ratio. Inspect routing and unmet prerequisites. Preview the toughest cut or action at viewing size. Check safe areas, motion, continuity, mouth and hand framing, matte edges and sound. For reusable talking-head drafts, use TH-03 for clean editorial or TH-05 for an emphatic explainer. Verify the base crop, emphasis crop and gesture crop after the camera transform, then review the director choices and caption provenance. Review a reduced full draft for editorial pacing before the master. [Talking-head edits](references/talking-head-edits.md)
+6. **Inspect, revise and verify.** Inspect actual exported frames and the hardest beat at normal playback. Revise the affected interval and check it again before the master. Use `scripts/verify_and_render.js` or the brand export for technical QA. Record dimensions, FPS, frame count, audio, full decode and SHA-256. Ship editable source, the manifest and a versioned master. Record creative picture review, listening review, owner approval and publication authorization independently.
+
+Use the [reference index](references/INDEX.md) for specialized contracts, the [user guide](README.md) for quick starts, and the [developer guide](CONTRIBUTING.md) for maintenance and packaging. Keep media, transcripts and credentials in the project's private workspace. The demo catalog uses original editable examples.

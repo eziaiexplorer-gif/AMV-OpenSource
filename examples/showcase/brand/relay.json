@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "name": "Lumen Relay",
+  "tagline": "Light in motion",
+  "context": "A fictional optical workshop",
+  "edition": "AMV identity study",
+  "seconds": 12,
+  "wordmarkFont": "Space",
+  "wordmarkWeight": 700,
+  "opticalCenter": [
+    0,
+    0
+  ],
+  "palette": {
+    "paper": "#f5eee1",
+    "ink": "#162530",
+    "accent": "#ca572d",
+    "pale": "#e6ae82",
+    "shadow": "#334955"
+  },
+  "parts": [
+    {
+      "path": "M -94 -68 L -5 -68 L 44 3 L -44 3 Z",
+      "from": "M -35 -25 L -5 -25 L 12 1 L -18 1 Z",
+      "travel": [
+        70,
+        55,
+        18
+      ]
+    },
+    {
+      "path": "M -42 24 L 45 24 L 94 95 L 8 95 Z",
+      "travel": [
+        -65,
+        70,
+        12
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "at": 0,
+      "kind": "sculpture",
+      "chapter": "Signal",
+      "lines": [
+        "Light",
+        "takes form"
+      ],
+      "caption": "A measured pulse"
+    },
+    {
+      "at": 2,
+      "kind": "assembly",
+      "chapter": "Relay",
+      "lines": [
+        "Two paths",
+        "one rhythm"
+      ],
+      "caption": "Forms register"
+    },
+    {
+      "at": 4,
+      "kind": "lockup",
+      "chapter": "Signature"
+    }
+  ],
+  "score": {
+    "bpm": 120,
+    "notes": [
+      [
+        0,
+        48,
+        "felt",
+        0.25
+      ],
+      [
+        4,
+        55,
+        "glass",
+        0.18
+      ],
+      [
+        8,
+        60,
+        "pluck",
+        0.2
+      ]
+    ]
+  }
+}

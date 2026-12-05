@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "name": "Lumen Relay",
+  "tagline": "Light in motion",
+  "context": "A fictional optical workshop",
+  "edition": "AMV identity study",
+  "seconds": 12,
+  "wordmarkFont": "Space",
+  "wordmarkWeight": 700,
+  "opticalCenter": [
+    0,
+    0
+  ],
+  "palette": {
+    "paper": "#f5eee1",
+    "ink": "#162530",
+    "accent": "#ca572d",
+    "pale": "#e6ae82",
+    "shadow": "#334955"
+  },
+  "parts": [
+    {
+      "path": "M -94 -68 L -5 -68 L 44 3 L -44 3 Z",
+      "from": "M -35 -25 L -5 -25 L 12 1 L -18 1 Z",
+      "travel": [
+        70,
+        55,
+        18
+      ]
+    },
+    {
+      "path": "M -42 24 L 45 24 L 94 95 L 8 95 Z",
+      "travel": [
+        -65,
+        70,
+        12
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "at": 0,
+      "kind": "prism",
+      "stage": "ink",
+      "side": "right",
+      "chapter": "Signal",
+      "lines": [
+        "Light",
+        "takes form"
+      ],
+      "from": [
+        0.6,
+        -0.2,
+        0.9
+      ],
+      "to": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": 2,
+      "kind": "register",
+      "stage": "paper",
+      "side": "left",
+      "chapter": "Relay",
+      "lines": [
+        "Two paths",
+        "one rhythm"
+      ]
+    },
+    {
+      "at": 4,
+      "kind": "lockup",
+      "stage": "ink",
+      "chapter": "Signature"
+    }
+  ],
+  "score": {
+    "bpm": 120,
+    "notes": [
+      [
+        0,
+        48,
+        "felt",
+        0.25
+      ],
+      [
+        4,
+        55,
+        "glass",
+        0.18
+      ],
+      [
+        8,
+        60,
+        "pluck",
+        0.2
+      ]
+    ]
+  },
+  "motion": {
+    "depth": 24,
+    "type": "contrast"
+  },
+  "design": {
+    "brief": {
+      "audience": "Design tool developers",
+      "objective": "Show a geometric mark resolving from light",
+      "message": "Two shapes form one signal",
+      "artDirection": "Warm copper on ink with a paper reveal",
+      "typography": "Single lockup hierarchy and short chapter lines",
+      "grid": "Image and caption occupy separate halves",
+      "hierarchy": "Mark first, wordmark second",
+      "motion": "Rotate and register the two pieces in depth",
+      "rhythm": "Opening, register, hold",
+      "storytelling": "A signal becomes a transferable identity",
+      "sound": "An original three-note score with a clean tail"
+    }
+  }
+}

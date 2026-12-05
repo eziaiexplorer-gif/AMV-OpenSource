@@ -1,0 +1,17 @@
+{
+  "name": "auto-motion-video-editor",
+  "version": "5.1.0",
+  "description": "Programmatic 60fps motion graphics generator and FFmpeg/OpenCV talking-head video editor",
+  "license": "MIT",
+  "scripts": {
+    "test": "python scripts/run_smoke_tests.py && npm run test:runtime",
+    "test:runtime": "node --test tests/*.test.cjs && python -m unittest discover -s tests",
+    "qa": "node scripts/verify_and_render.js --html index.html --check-only",
+    "render": "node scripts/verify_and_render.js --html index.html --render --out out/final_60fps.mp4"
+  },
+  "devDependencies": {
+    "matter-js": "0.20.0",
+    "playwright": "^1.48.0",
+    "three": "0.170.0"
+  }
+}
